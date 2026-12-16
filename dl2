@@ -1,0 +1,23 @@
+pip install keras
+pip install --upgrade pip  
+pip install tensorflow
+pip install numpy==1.24
+pip install --upgrade h5py
+import tensorflow as tf
+
+from tensorflow import keras
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import random
+%matplotlib inline
+
+mnist = tf.keras.datasets.mnist
+(x_train, y_train), (x_test, y_test) = mnist.load_data()
+
+len(x_train)
+len(x_test)
+len(y_test)
+len(y_train)
+x_train.shape
+x_train[0]
